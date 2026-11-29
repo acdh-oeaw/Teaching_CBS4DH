@@ -185,7 +185,7 @@ Theoretically, you could even run `git pull` without running `git fetch` before,
 ## Cheatsheets
 
 * GitHub: https://education.github.com/git-cheat-sheet-education.pdf
-* GitLab: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+* GitLab: https://web.archive.org/web/20240308111554/https://about.gitlab.com/images/press/git-cheat-sheet.pdf
 
 ## Instructors
 
